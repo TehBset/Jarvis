@@ -1,0 +1,13 @@
+# Python 3.13, macOS на Apple Silicon (mlx-whisper работает только на M-чипах)
+vosk==0.3.44
+sounddevice==0.5.6
+soundfile==0.14.0
+numpy==2.5.5
+mlx-whisper==0.4.3
+silero-vad==6.2.3
+yt-dlp==2026.10.26
+torch==2.15.0
+torchaudio==2.11.1
+coqui-tts[codec]==0.28.0
+transformers==4.57.6   # 5.x ломает XTTS
+six==1.17.0
